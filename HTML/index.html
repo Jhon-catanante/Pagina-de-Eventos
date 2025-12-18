@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Eventos - Cabrobó do Sul</title>
+    
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <style>
+        body {
+            background-color: #e0e4e2; 
+        }
+        .header- {
+            background-color: #2d71d6; 
+            color: white;
+            padding: 69px 36px;
+            margin-bottom: 36px;
+            border-radius: 0;
+        }
+        
+        .footer {
+            padding-top: 30px;
+            padding-bottom: 30px;
+        }
+        .footer img {
+            width: 20px;
+            margin-right: 5px;
+        }
+        h2{
+        font-size: 30px;
+        display: inline-block;
+        padding: 20px;
+        background-color: #c8cace;
+        border-bottom: 2px solid #2779f3;
+        }
+    </style>
+</head>
+
+<body>
+    
+    <header class="header- text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold"><i class="fas fa-calendar-alt me-3"></i> Agenda de Eventos Geeks em São Paulo</h1>
+            <p class="lead">Descubra os melhores Eventos nerds em qualquer lugar do Brasil!!</p>
+        </div>
+    </header>
+
+    <section class="container mb-5">
+        <div class="row g-3 bg-white p-3 rounded shadow-sm align-items-center">
+            <div class="col-md-4">
+                <input type="text" class="form-control" placeholder="Pesquisar eventos..">
+            </div>
+            <div class="col-md-3">
+                <select class="form-select">
+                    <option selected>Todas as Categorias</option>
+                    <option>Yugioh</option>
+                    <option>Pokémon</option>
+                    <option>Harry-Potter</option>
+                    <option>Campeonatos</option>
+                    <option>Beyblade</option>
+                    <option>Colecionavél</option>
+                    <option>Game of thrones</option>
+                    
+                    
+                </select>
+            </div>
+            <div class="col-md-3">
+                <input type="date" class="form-control">
+            </div>
+            <div class="col-md-1">
+                <button class="btn btn-primary w-100"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mb-5 flex-grow-1">
+        <h2 class="mb-4 text-primary">Catalogo de Eventos</h2>
+        
+        
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="/img/harry-potter.jpg" class="card-img-top" alt="Encontros de fãs">
+                    <div class="card-body">
+                        <span class="badge bg-primary mb-2"><i class="fas fa-music"></i>Harry-Potter</span>
+                        <h5 class="card-title text-truncate"> Harry-Potter</h5>
+                        <p class="card-text text-muted mb-1"><i class="fas fa-map-marker-alt me-1"></i> Hotel Boa Vista, Palco Principal <br> <mark>Rua Convenções,N:1332</mark></p>
+                        <p class="card-text event-card-date"><i class="fas fa-calendar-day me-1"></i> 10 de Dezembro de 2025 — 20:00</p>
+                        
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="/img/chapeu seletor.jpg" class="card-img-top" alt="Chapéu seletor">
+                    <div class="card-body">
+                        <span class="badge bg-primary mb-2"><i class="fas fa-music"></i> Harry-Potter </span>
+                        <h5 class="card-title text-truncate">Descubra a sua casa</h5>
+                        <p class="card-text text-muted mb-1"><i class="fas fa-map-marker-alt me-1"></i> Hotel Boa Vista, Área Externa <br> <mark>Rua Presidente do dente, N:887</mark></p>
+                        <p class="card-text event-card-date"><i class="fas fa-calendar-day me-1"></i> 15 de Dezembro de 2025 — 18:00</p>
+                       
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="/img/lol.webp" class="card-img-top" alt="Campeonato de League of legends">
+                    <div class="card-body">
+                        <span class="badge bg-primary mb-2"><i class="fas fa-music"></i> Campeonatos</span>
+                        <h5 class="card-title text-truncate">Campeonato de lol - sub 15 - free elo</h5>
+                        <p class="card-text text-muted mb-1"><i class="fas fa-map-marker-alt me-1"></i> Parque iberapuru <br> <mark>Rua salgado fino,N:500</mark></p>
+                        <p class="card-text event-card-date"><i class="fas fa-calendar-day me-1"></i> 22 de Dezembro de 2025 — 18:30</p>
+                       
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="/img/mangaká.webp" class="card-img-top" alt="Campeonato de manga,o melhor vence">
+                    <div class="card-body">
+                        <span class="badge bg-primary mb-2"><i class="fas fa-music"></i> Campeonatos</span>
+                        <h5 class="card-title text-truncate">Campeonato de Mangaká</h5>
+                        <p class="card-text text-muted mb-1"><i class="fas fa-map-marker-alt me-1"></i> Editora Sato <br> <mark>Rua do anão,N:345</mark></p>
+                        <p class="card-text event-card-date"><i class="fas fa-calendar-day me-1"></i> 29 de Dezembro de 2025 — 14:00</p>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="/img/Pokemon tcg.webp" class="card-img-top" alt="Trocas de Cartas pokemon tcg">
+                    <div class="card-body">
+                        <span class="badge bg-primary mb-2"><i class="fas fa-music"></i> Pokémon</span>
+                        <h5 class="card-title text-truncate">Encontro de Treinadores Pokémon</h5>
+                        <p class="card-text text-muted mb-1"><i class="fas fa-map-marker-alt me-1"></i> Parque vila mal <br> <mark>Rua do joelho molhado,N:2233</mark></p>
+                        <p class="card-text event-card-date"><i class="fas fa-calendar-day me-1"></i> 05 de Janeiro de 2026 — 19:00</p>
+                        
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="/img/mew.jpg" class="card-img-top" alt="Evento especial de Pokemon go: O Mew aparece ">
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2"><i class="fas fa-utensils"></i> Pokémon</span>
+                        <h5 class="card-title text-truncate">Pokemon Go: Mew</h5>
+                        <p class="card-text text-muted mb-1"><i class="fas fa-map-marker-alt me-1"></i> Parque de Cabrobó, Setor C <br> <mark>Rua do Osvalo Pinto,N:567</mark></p>
+                        <p class="card-text event-card-date"><i class="fas fa-calendar-day me-1"></i> 14 a 16 de Dezembro de 2025 — 10:00 – 12:00</p>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="/img/neos.jpg" class="card-img-top" alt="Campeonato tcg Yugiohgx">
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2"><i class="fas fa-beer"></i> Yugioh</span>
+                        <h5 class="card-title text-truncate">Campeonato de Yugioh gx</h5>
+                        <p class="card-text text-muted mb-1"><i class="fas fa-map-marker-alt me-1"></i> Centro de Convenções, Área Externa <br> <mark>Rua Bilabilu,N:409</mark></p>
+                        <p class="card-text event-card-date"><i class="fas fa-calendar-day me-1"></i> 28 de Dezembro de 2025 — 17:00</p>
+                        
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="/img/duellinkss.jpg" class="card-img-top" alt="Yugioh duel links ">
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2"><i class="fas fa-pizza-slice"></i> Yugioh</span>
+                        <h5 class="card-title text-truncate">Yugioh duel links torneio</h5>
+                        <p class="card-text text-muted mb-1"><i class="fas fa-map-marker-alt me-1"></i> EVENTO KONAMI <br> <mark>Rua morais de azedo,N:789</mark></p>
+                        <p class="card-text event-card-date"><i class="fas fa-calendar-day me-1"></i> 10 de Janeiro de 2026 — 14:00</p>
+                       
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="/img/got.jpg" class="card-img-top" alt="GAME OF THRONES FIGURINO REAL">
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2"><i class="fas fa-truck"></i> Game of thrones</span>
+                        <h5 class="card-title text-truncate">ESPADAS-ARMADURAS-DRAGÕES </h5>
+                        <p class="card-text text-muted mb-1"><i class="fas fa-map-marker-alt me-1"></i> Comida gostosa, Esquina <br> <mark>Rua palmeiras,N:444</mark></p>
+                        <p class="card-text event-card-date"><i class="fas fa-calendar-day me-1"></i> 25 de Janeiro de 2026 — 18:00</p>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="/img/colecionaveis.JPG" class="card-img-top" alt="Colecionaveis">
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2"><i class="fas fa-wine-glass"></i> Colecionavél</span>
+                        <h5 class="card-title text-truncate"> Colecionaveis - Figure- ARTE</h5>
+                        <p class="card-text text-muted mb-1"><i class="fas fa-map-marker-alt me-1"></i> Shopping Internacional Agusto de Mesquita<br><mark>Rua Magalhoes,N:1000</mark></p>
+                        <p class="card-text event-card-date"><i class="fas fa-calendar-day me-1"></i> 01 de Fevereiro de 2026 — 20:00</p>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="/img/ryuga.jpg" class="card-img-top" alt="torneio de BeybladeX Hasbro">
+                    <div class="card-body">
+                        <span class="badge bg-warning text-dark mb-2"><i class="fas fa-theater-masks"></i> Beyblade</span>
+                        <h5 class="card-title text-truncate">Campeonato de BeybladeX </h5>
+                        <p class="card-text text-muted mb-1"><i class="fas fa-map-marker-alt me-1"></i> Teatro Municipal <br> <mark>Rua literal,N:899</mark></p>
+                        <p class="card-text event-card-date"><i class="fas fa-calendar-day me-1"></i> 20 de Dezembro de 2025 — 14:00</p>
+                        
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="/img/beybalde.jpg" class="card-img-top" alt="Trocas de Beyblade">
+                    <div class="card-body">
+                        <span class="badge bg-warning text-dark mb-2"><i class="fas fa-laugh-squint"></i> Beyblade</span>
+                        <h5 class="card-title text-truncate">Beyblade metal figth</h5>
+                        <p class="card-text text-muted mb-1"><i class="fas fa-map-marker-alt me-1"></i> Centro Comunitário <br> <mark>Rua papel e pedra,N:723 </mark></p>
+                        <p class="card-text event-card-date"><i class="fas fa-calendar-day me-1"></i> 27 de Dezembro de 2025 — 20:30</p>
+                        
+                    </div>
+                </div>
+            </div>
+
+            
+
+          
+
+           
+
+            
+        <div class="text-center mt-5">
+            <button class="btn btn-lg btn-outline-secondary">Carregar Mais Eventos...</button>
+        </div>
+        
+    </section>
+
+    <footer class="footer bg-dark text-light mt-auto">
+
+                
+                <div class="col-md-4 py-3" style=" justify-content: baseline;">
+                    <h5>Redes Sociais</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="https://br.linkedin.com/" class="text-decoration-none text-light"><i class="fab fa-linkedin me-2"></i> Linkedin</a></li>
+                        <li><a href="https://www.facebook.com/" class="text-decoration-none text-light"><i class="fab fa-facebook me-2"></i> Facebook</a></li>
+                        <li><a href="https://www.instagram.com/" class="text-decoration-none text-light"><i class="fab fa-instagram me-2"></i> Instagram</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-4 py-3">
+                    <h5>Contato</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-map-marker-alt me-2"></i> Praça Tereza Cristina, 100 - Centro -  - SP</li>
+                        <li><i class="fas fa-phone me-2"></i> (11) 99999-9999</li>
+                        <li><i class="fas fa-envelope me-2"></i> eventosnerds@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center bg-secondary py-2">
+            <small>&copy; 2025 nerds Brasil</small>
+        </div>
+    </footer>
+    
+    
+    
+    </div>
+    <script src="/JS/javinha.js"></script>
+</body>
+</html>
