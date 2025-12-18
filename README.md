@@ -1,2 +1,2 @@
 # Pagina-de-Eventos
-Uma Pagina de Cadastro de Eventos de uma cidade fictícia 
+Uma Pagina de de Eventos de NERDS
